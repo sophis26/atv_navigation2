@@ -10,7 +10,7 @@ export default function Detalhe({route, navigation}: any ){
             <Text>detalhes do livro:</Text>
             <Text>ID: {idlivro}</Text>
             <Text>Titulo: {titulolivro}</Text>
-            <Button title='Voltar' onPress={ () => navigation.goBack}/>
+            <Button title='Voltar' onPress={ () => navigation.goBack()}/>
         </View>
     );
 }

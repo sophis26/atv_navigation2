@@ -2,6 +2,7 @@ import React from 'react';
 import {View, Text, Button,StyleSheet} from 'react-native'; 
 
 export default function ListaProdutos({navigation}: any ){
+    //mock:
     const Livro = {
         id: '123', 
         titulo: 'Diário de um banana', 
